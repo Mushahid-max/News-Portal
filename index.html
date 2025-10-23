@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🗞️ News Portal - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+ <nav class="navbar">
+  <div class="container flex justify-between items-center">
+    <a href="#" class="logo hover-scale">
+      <img src="https://st3.depositphotos.com/1030956/16534/v/450/depositphotos_165348498-stock-illustration-social-telecommunication-theme-emblem.jpg" alt="logo" />
+    </a>
+
+    <ul class="nav-links flex gap-6">
+      <li class="nav-item hover-underline" id="ipl" onclick="onNavItemClick('ipl')">IPL</li>
+      <li class="nav-item hover-underline"id="finance" onclick="onNavItemClick('finance')">Finance</li>
+       <li class="nav-item hover-underline"id="Technology" onclick="onNavItemClick('Technology')">Technology</li>
+      <li class="nav-item hover-underline"id="politics" onclick="onNavItemClick('politics')">Politics</li>
+       <li class="nav-item hover-underline"id="Entertainment" onclick="onNavItemClick('Entertainment')">Entertainment</li>
+    </ul>
+
+    <div class="search-bar flex">
+      <input type="text" class="news-input" placeholder="e.g. science" />
+      <button class="search-button">Search</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="cards-container container flex" id="cards-container"></div>
+</main>
+
+
+<template id="template-news-card">
+  <div class="card">
+    <div class="card-header">
+      <img src="https://via.placeholder.com/400x200" alt="news-img" class="news-img" />
+    </div>
+    <div class="card-content">
+      <h3 class="news-title">this is the title</h3>
+      <h6 class="news-source">end gadget 26/07/04</h6>
+      <p class="news-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit eligendi hic porro laboriosam. Amet praesentium tenetur similique quaerat, exercitationem unde.</p>
+    </div>
+  </div>
+</template>
+
+<script src="script.js"></script>
+
+<footer style="background-color: #0a0a0a; color: white; padding: 40px 20px; text-align: center;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <h2 style="color: #00ffd0; font-size: 24px; margin-bottom: 10px;">NewsWorld</h2>
+    <p style="font-size: 14px; color: #bbb; max-width: 600px; margin: 0 auto 20px;">
+      Your daily source of curated news from around the globe. Stay updated with the latest headlines, trending topics, and stories that matter.
+    </p>
+    
+    <p style="font-size: 13px; color: white;">&copy; 2025 NewsWorld. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+<!-- Loader -->
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+
+</html>
