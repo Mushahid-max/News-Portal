@@ -1,5 +1,5 @@
 const API_KEY = "a08f775a9a1ca277c8cc723936062684";
-const url = "https://newsapi.org/v2/everything?q=";
+const url = "https://gnews.io/api/v4/search?q=";
 
 let allArticles = [];
 let currentIndex = 0;
